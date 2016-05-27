@@ -1,11 +1,17 @@
-# uart_ice40
+## uart_ice40
 
-The iCE40 FPGAs are rather small, with 1k and 10k 4-input LUTs. Hence implementation size must be small. This project is a minimal UART specifically written for iCE40. 
+The iCE40 FPGAs are small, with 1k and 10k 4-input LUTs. Hence the implementation size of constructions really matters. This project is a minimal UART specifically written for iCE40. 
 
-## Status
-Code compiles. No debugging done yet.
+### Status
+* Compilation: Code compiles using Lattice Icecube2/Synplify
+* Simulation: Very incomplete. One simulation ![done](https:../asdf/asdf.png). Sends and receives a 'B' at 115200 bps.
+* Hardware: Not tested
 
-## Plans
-Time permitting, the design should be simulated and debugged on paper in a relative near future.
+### Plans
+* Must increase simulation coverage
+* Documentation
+* Test on iceStick
+* Nothing much can be expected to happen until around 10th June.
+
 
 
