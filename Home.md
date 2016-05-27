@@ -4,7 +4,7 @@ The iCE40 FPGAs are small, with 1k and 10k 4-input LUTs. Hence the implementatio
 
 ### Status
 * Compilation: Code compiles using Lattice Icecube2/Synplify
-* Simulation: Very incomplete. One simulation [done](https://../blob/master/doc/1st_simsuccess.png). Sends and receives a 'B' at 115200 bps.
+* Simulation: Very incomplete. One simulation [done](https:../blob/master/doc/1st_simsuccess.png). Sends and receives a 'B' at 115200 bps.
 * Hardware: Not tested
 
 ### Plans
