@@ -6,7 +6,7 @@ The iCE40 FPGAs are small, with 1k and 10k 4-input LUTs. Hence the implementatio
 * Compilation: Code compiles using Lattice Icecube2/Synplify. Compiles with Yosys (contribution by gthommasen).
 * Simulation: Thought to be complete.
 * Hardware: 115200 tested on iCEstick.
-* Documentation, see [main documentation file](doc/uartICE40.pdf)
+* Documentation, see [main documentation file](../doc/uartICE40.pdf)
 
 ### Plans
 * Several old files should be deleted from the project. For the time being, consult directories src and doc.
